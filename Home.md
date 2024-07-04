@@ -4,3 +4,4 @@ first alpha todo list:
 * no correctness enforcement
 * simple greedy token counter
 * simple score script without any options
+* set up user code template
